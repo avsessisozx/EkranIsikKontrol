@@ -1,6 +1,6 @@
 # Ekran Işık Kontrol
 
-> ⬇️ **İndir:** [Windows (ZIP)](https://github.com/avsessisozx/EkranIsikKontrol/releases/latest/download/EkranIsikKontrol.zip)
+> ⬇️ **İndir:** [Windows (ZIP)](https://github.com/bengutamga/EkranIsikKontrol/releases/latest/download/EkranIsikKontrol.zip)
 
 Masaüstü monitörün parlaklığını telefondaki gibi tek kaydırıcıyla ayarlayan, Windows ekran ayarlarını,
 gece ışığını ve fare ışığını tek pencerede toplayan, hafif ve Türkçe bir Windows programı.
@@ -51,7 +51,7 @@ gece ışığını ve fare ışığını tek pencerede toplayan, hafif ve Türk�
 
 - DDC/CI monitörün menüsünde kapalıysa ya da monitör bazı USB/dock adaptörleriyle bağlıysa parlaklık değiştirilemez.
 - Kasa fanlarının ışığı kasanın kendi kontrol kutusuna bağlıysa hiçbir program onu değiştiremez.
-- Klavye bu programda yoktur; Corsair K55 için [K55 Kontrol](https://github.com/avsessisozx/K55Kontrol) kullanılır.
+- Klavye bu programda yoktur; Corsair K55 için [K55 Kontrol](https://github.com/bengutamga/K55Kontrol) kullanılır.
 
 ## Derleme
 
